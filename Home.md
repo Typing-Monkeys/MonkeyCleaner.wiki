@@ -1,0 +1,2 @@
+Benvenuti nella sala del sapere delle Scimmie, Vincenzino, la scimmia col pipino risponderà ad ogni vostro quesito.
+![](https://github.com/Typing-Monkeys/MonkeyCleaner/blob/main/Dataset_Artista/Vincenzino.png)
