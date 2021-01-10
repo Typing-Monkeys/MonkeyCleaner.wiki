@@ -10,3 +10,5 @@ Benvenuti nella sala del sapere delle Scimmie, Vincenzino, la scimmia col pipino
 ## Concetti e Sapere
 * **Hierarchy**: A volte può capitare che delle immagini si trovino dentro ad altre immagini, in questi casi vengono distinte in padri e figli.
 Il concetto di **Hierarchy** serve per indicare a quale figlio appartiene una data sottoimmagine.
+Nel nostro caso guardiamo il primo elemento dei 4 della gerarchia.
+Si controlla se il primo è -1 e il primo e != da -1.
